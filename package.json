@@ -1,0 +1,47 @@
+{
+  "name": "task-diary",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alcopper/task-diary.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alcopper/task-diary/issues"
+  },
+  "homepage": "https://github.com/alcopper/task-diary#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.9.0",
+    "body-parser": "^2.2.2",
+    "connect-nedb-session": "^0.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "csurf": "^1.11.0",
+    "express": "^5.2.1",
+    "express-fileupload": "^1.5.2",
+    "express-session": "^1.19.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "lowdb": "^7.0.1",
+    "md5": "^2.3.0",
+    "megajs": "^1.3.9",
+    "nedb-promises": "^6.2.3",
+    "node-id3": "^0.2.9",
+    "object-path": "^0.11.8",
+    "sqlite3": "^6.0.1",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "@types/object-path": "^0.11.4",
+    "nodemon": "^3.1.14"
+  }
+}
